@@ -1,7 +1,7 @@
 export default function Footer() {
   return (
     <footer>
-      <div className="wrap">
+      <div className="wrap" data-reveal="fade">
         <div className="foot-grid">
           <div>
             <div className="foot-logo">Grand Miami</div>

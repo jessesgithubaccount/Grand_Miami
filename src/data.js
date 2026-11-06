@@ -1,13 +1,13 @@
-import manicures from './assets/service-manicures.jpg';
-import pedicures from './assets/service-pedicures.jpg';
-import nailArt from './assets/service-nail-art.jpg';
-import lashBrow from './assets/service-lash-brow.jpg';
-import waxing from './assets/service-waxing.jpg';
-import g1 from './assets/gallery-1.jpg';
-import g2 from './assets/gallery-2.jpg';
-import g3 from './assets/gallery-3.jpg';
-import g4 from './assets/gallery-4.jpg';
-import g5 from './assets/gallery-5.jpg';
+import manicures from './assets/service-manicures.webp';
+import pedicures from './assets/service-pedicures.webp';
+import nailArt from './assets/service-nail-art.webp';
+import lashBrow from './assets/service-lash-brow.webp';
+import waxing from './assets/service-waxing.webp';
+import g1 from './assets/gallery-1.webp';
+import g2 from './assets/gallery-2.webp';
+import g3 from './assets/gallery-3.webp';
+import g4 from './assets/gallery-4.webp';
+import g5 from './assets/gallery-5.webp';
 
 export const PHONE = '+254743574313';
 export const PHONE_DISPLAY = '+254 743 574313';

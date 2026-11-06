@@ -11,11 +11,13 @@ import Visit from './components/Visit.jsx';
 import Footer from './components/Footer.jsx';
 import ToTop from './components/ToTop.jsx';
 import CallToast from './components/CallToast.jsx';
+import useScrollReveal from './useScrollReveal.js';
 
 export default function App() {
   const [navOpen, setNavOpen] = useState(false);
   const [message, setMessage] = useState(null); // { copied: boolean } | null
   const timer = useRef();
+  useScrollReveal();
 
   const show = useCallback(copied => {
     setMessage({ copied });

@@ -4,8 +4,8 @@ export default function Duo() {
   return (
     <section className="duo" id="known">
       <div className="wrap duo-grid">
-        {DUO.map(d => (
-          <article className="duo-panel" key={d.title}>
+        {DUO.map((d, i) => (
+          <article className="duo-panel" key={d.title} data-reveal style={{ '--d': `${i * 120}ms` }}>
             <div className="duo-body">
               <p className="eyebrow">{d.eyebrow}</p>
               <h2>{d.title}</h2>

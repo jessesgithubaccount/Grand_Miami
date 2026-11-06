@@ -3,7 +3,7 @@ import { PHONE, PHONE_DISPLAY } from '../data.js';
 export default function Visit({ onBook, message }) {
   return (
     <section className="visit visit-solo" id="visit">
-      <div className="visit-info">
+      <div className="visit-info" data-reveal>
         <p className="eyebrow">Visit Us</p>
         <h2>For your next appointment</h2>
         <div className="visit-detail">
